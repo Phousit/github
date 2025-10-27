@@ -1,17 +1,15 @@
-import Image from "next/image";
+
 
 export default function Home() {
   return (
-    <nav className="flex justify-between p-4 bg-gray-200">
+    <nav className="flex justify-between p-4 bg-blue-300 items-center shadow-md ">
       <div>
-        <Image src="" alt="" />
-        
-        <h3>LOGO</h3>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCcjFgjxYvaJvZFXM_vpG9lepQglP7RcgRjQ&s" alt="logo" className=" w-20 h-20 rounded-3xl"/>
       </div>
       <div >
-        <ul>
+        <ul className="flex space-x-8 p-5  font-semibold ">
           <li>
-            <a href="/home">Home</a>
+            <a href="/home" className="">Home</a>
           </li>
           <li>
             <a href="/about">About</a>
